@@ -12,7 +12,9 @@
 - Música: tema principal "Steel Laced Pursuit" (~140 BPM) em `assets/audio/music/` é a **referência de direção musical** (ver `docs/arte.md` §9).
 - Personagens: Gato (inicial), Guaxinim Hacker, Pug. Inimigos: 34 (ver `docs/bestiario.md`). Arte conceitual em `assets/concept/`.
 
-**Fonte da verdade do design: `docs/GDD.md`.** Consulte também `docs/bestiario.md` e `docs/arte.md` antes de implementar.
+> **MUDANÇA DE RUMO (22/12/2026), branch `metroidvania`:** o jogo está virando um **metroidvania** com campanha de 4–6 h. História em `docs/metroidvania/02-biblia.md` [PROPOSTA]. A versão antiga (v0.26) está na branch `versao-0.26` e continua em `main`. Pasta de trabalho no PC do produtor: `Documents\\Neko Neko`.
+
+**Fonte da verdade do design da v0.26: `docs/GDD.md`.** Consulte também `docs/bestiario.md` e `docs/arte.md` antes de implementar.
 
 ## Stack técnica (decidida em 07/11/2026)
 - **Jogo 100% web: HTML5 Canvas 2D + JavaScript (módulos ES), sem bibliotecas externas.** Código em `web/`. Depois será empacotado como app Android (ex.: Capacitor). Detalhes em **`docs/arquitetura.md`**.
@@ -39,6 +41,7 @@ Ver seção 9 do `docs/GDD.md`.
 | `art-audio-director` | Estilo neon, legibilidade, sprites, VFX, música e SFX |
 | `backend-liveops` | Save, carteira de moedas, validação de compras, missões, placar, analytics, config remota |
 | `qa-balance-tester` | Testes, bugs, performance, balanceamento de partida e economia |
+| `pesquisador-narrativo`, `roteirista`, `editor-de-historia` | Equipe de história do metroidvania (`docs/metroidvania/`) |
 | `web-wiki` | Site/wiki do jogo (história, personagens, monstros, jogabilidade, download do APK) em `site/` |
 
 ## Convenções
