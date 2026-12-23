@@ -26,7 +26,7 @@ No alto da Torre fica a **Mesa do Rodízio**. A cada quarenta minutos alguém es
 
 ### Linha do tempo (o jogador só monta aos poucos)
 1. **Anos atrás.** Os fusíveis estavam sendo roubados para o Mall e a Torre. Cida recolhe seis bichos feridos, conserta cada um e põe o fusível no implante, com o carimbo **G** de Gambiarra. Ela os esconde ali, e acaba amando os seis. Só conta a Bento.
-2. **Dia 0.** Anselmo, operador da Mesa, pede: "me cobre só uma noite?". Cida deixa uma máquina grande de **babá** na casa dos outros cinco ("não deixe sair"); Pavio nunca saía, então ficou sem, diz "já volto" e sobe.
+2. **Dia 0.** Anselmo, operador da Mesa, pede: "me cobre só uma noite?". Cida deixa uma máquina grande de **babá** na casa dos outros cinco ("não deixe sair"). Pavio nunca saía, então fica sem. Ela diz "já volto" e sobe.
 3. **Dias 1 a 40.** Anselmo não volta. A Mesa pede uma escolha a cada quarenta minutos; ela cochila entre uma e outra. A linha de voz está cortada, então o único contato com o mundo é **Breu**, o corvo, que leva recados e marmitas.
 4. **Dia 41.** Cida entrega a Breu um **pedido de substituto**. Com medo de ficar só, ele o esconde e para de levar comida a Pavio, esperando que o gato ache outra casa. Pavio, com fome, sai atrás dela. O Distrito apaga.
 5. **Minutos depois.** Cida vê o ponto sumir e assobia por toda a rede: **procurem meu gato e tragam para mim**. Distorcido, é **o Sinal**.
